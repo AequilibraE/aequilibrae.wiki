@@ -9,3 +9,5 @@ Currently, only travel time is supported for equilibrium assignments. Adding oth
 
 
 
+## frequency based transit assignment
+We are not aware of any open-source implementations here, but do we really want to open that can of worms? Optimal strategies is relatively straight forward, but this requires a lot of infrastructure and data structures to be implemented.
