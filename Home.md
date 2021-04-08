@@ -2,9 +2,6 @@ Welcome to the aequilibrae wiki! In the following, we list improvements and feat
 
 The idea of this wiki is to keep ideas here until the stage where they can be turned into issues to discuss concrete implementation steps. The core developer team is always happy to discuss ideas and algorithms, and to give pointers and directions.
 
-## Assignment cost function
-Currently, only travel time is supported for equilibrium assignments. Adding other link costs, like tolls, would make the assignment more generic. Note that the form of the cost function for multi-class assignment for the currently implemented methods is rather restrictive, see e.g. https://doi.org/10.1177/0361198119837496
-
 ## turn penalties in shortest path
 
 ## select link analysis
