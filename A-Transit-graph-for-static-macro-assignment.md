@@ -145,7 +145,7 @@ We can use more attributes for specific link types, e.g.:
 - *o_line_id*: origin line id for *transfer* links
 - *d_line_id*: destination line id for *transfer* links
 
-Next, we are going to see some examples. The first one is a classic transit network example with only four stops and four lines.
+Next, we are going see a classic transit network example with only four stops and four lines.
 
 ## A Small example : Spiess and Florian
 
@@ -166,8 +166,7 @@ Passengers want to go from A to B, so we can divide the network area into two di
 
 <img src="https://user-images.githubusercontent.com/35044397/208089460-913526d1-fd40-4ed8-b1a3-65cf264de336.jpg" width="800">
 
-Let's describe each link:
-
+Here is a table listing all links :
 
 | link id | link type | line id | cost | frequency |
 |---------|-----------|---------|------|-----------|
