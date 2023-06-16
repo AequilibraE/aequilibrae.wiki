@@ -1,4 +1,4 @@
-The GTFS for the Lyon test case has been imported into the transit database. The goal is to create the graph for the assignment using the Spiess & Florian algorithm. 
+The GTFS for the Lyon test case has been imported into the transit database. The goal is to create the graph for the assignment using Spiess & Florian's algorithm. 
 
 ## Assumptions
 
